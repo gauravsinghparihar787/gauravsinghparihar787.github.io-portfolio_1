@@ -1,0 +1,78 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}</style></head><body>
+<title>Gaurav Singh Parihar</title>
+<meta name="claude:search" content="One-page developer portfolio with about, skills, internship, projects, education and contact sections. Has a photo area at top right, a light and dark toggle.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* layout: sticky nav, split hero with photo right, then label column + content */
+:root{--bg:#f6f8fb;--card:#fff;--fg:#131c31;--mut:#56617a;--line:#dbe1ec;--acc:#2447d6;--on:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1322;--card:#151d31;--fg:#e8ecf6;--mut:#9ca8c2;--line:#28334d;--acc:#8ca4ff;--on:#0d1322;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1322;--card:#151d31;--fg:#e8ecf6;--mut:#9ca8c2;--line:#28334d;--acc:#8ca4ff;--on:#0d1322;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+a{color:var(--acc)}:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.w{max-width:1040px;margin:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding-block:12px}
+nav .logo{margin-right:auto;font-size:20px}nav a{color:var(--mut);text-decoration:none;font-weight:500;font-size:14px}nav a.on{color:var(--acc)}
+button,.btn{font:600 14px Inter,system-ui,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:6px;padding:8px 14px;cursor:pointer;text-decoration:none}
+.btn.main{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.hero{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:start;padding-block:64px}
+.hero h1{font-size:clamp(34px,6vw,62px)}
+.hero p{margin-top:20px;max-width:54ch;color:var(--mut)}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.photo{width:clamp(110px,24vw,260px);aspect-ratio:4/5;border-radius:12px;background:var(--card);border:1px solid var(--line);box-shadow:14px 14px 0 var(--acc);display:grid;place-items:center;overflow:hidden;position:relative;font:700 56px 'Space Grotesk',sans-serif;color:var(--acc)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+section{border-top:1px solid var(--line);padding-block:52px;scroll-margin-top:64px}
+.cols{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px}h2{font-size:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;transition:opacity .25s,border-color .25s,transform .25s}
+.card:hover{transform:translateY(-3px);border-color:var(--acc)}.card h3{font-size:18px;margin-bottom:8px}.card p{margin:0;color:var(--mut)}
+.card small{display:block;color:var(--acc);font-weight:600;margin-top:12px}
+.three{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:20px}
+@media(max-width:700px){.three{grid-template-columns:1fr}}
+dl{margin:0;display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px}dt{font-weight:600}dd{margin:0;color:var(--mut)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:12px;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding-block:24px;color:var(--mut);font-size:14px}
+@media(max-width:700px){.cols{grid-template-columns:1fr}.hero{gap:24px;padding-block:36px}.hero h1{font-size:30px}.hero>div:first-child{min-width:0}dl{grid-template-columns:1fr;gap:2px}}
+@media(max-width:480px){.hero{grid-template-columns:1fr}.photo{order:-1;justify-self:end;width:140px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<header><nav class="w"><span class="logo">GSP</span><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a><button id="theme" type="button">Dark / Light</button></nav></header>
+<main class="w">
+<div class="hero" id="about"><div>
+<h1>Gaurav Singh Parihar</h1>
+<p>B.Tech Computer Science and Engineering graduate (2026) with a passion for web development and full-stack engineering. I have hands-on experience in JavaScript, Python and C++, and I am eager to contribute to real-world projects and grow as a developer.</p>
+<div class="acts"><a class="btn main" href="#projects">View my projects</a><a class="btn" href="https://github.com/GauravSParihar" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/gaurav-singh-0b7271459" target="_blank" rel="noopener">LinkedIn</a></div>
+</div>
+<div class="photo">GSP<img src="photo.jpg" alt="Gaurav Singh Parihar" onerror="this.remove()"></div></div>
+
+<section id="education" class="cols"><h2>Education</h2><div>
+<h3>B.Tech, Computer Science and Engineering</h3><p>Jaypee University of Engineering and Technology · Graduated 2026<br><span style="color:var(--mut)">Data Structures and Algorithms, Full Stack Development, OOP, Computer Networks, Operating Systems</span></p>
+<h3>Shanti Public Higher Secondary School, Guna</h3><p>CBSE Class X (2020)<br>CBSE Class XII (2022)</p></div></section>
+
+<section id="skills" class="cols"><h2>Skills</h2><dl>
+<dt>Languages</dt><dd>C, C++, Java, JavaScript, Python</dd><dt>Web</dt><dd>HTML, CSS, React</dd><dt>Databases</dt><dd>MySQL, MongoDB</dd><dt>Tools</dt><dd>Git, GitHub, VS Code, Postman, Docker</dd><dt>Strengths</dt><dd>Problem solving, analytical thinking, teamwork</dd><dt>Interests</dt><dd>Web development, AI, cloud</dd></dl></section>
+
+<section id="experience" class="cols"><h2>Experience</h2><div class="card"><h3>Frontend Developer Intern</h3><p><b>Softkode Technologies Pvt. Ltd.</b>, Pune · 10 June 2025 to 10 August 2025</p><p>Designed and built responsive interfaces with React.js, HTML and CSS. Integrated APIs, improved cross-platform performance, took part in code reviews, used Git, and worked closely with backend and UI/UX teams.</p></div></section>
+
+<section id="projects"><h2>Projects</h2>
+<div class="grid three">
+<article class="card"><h3>ExpenseMonitor</h3><p>Personal expense tracker to add, edit and categorise transactions, with filters and interactive monthly and category charts.</p><small>JavaScript · Chart.js</small></article>
+<article class="card"><h3>Ebook Website</h3><p>A library management system for catalogue and inventory tracking, with real-time availability status, pricing and date management.</p><small>Library management system</small></article>
+<article class="card"><h3>Bus Ticket Booking</h3><p>Search buses, view routes, check seat availability, book tickets and make reservations.</p><small>Booking system</small></article>
+</div></section>
+
+<section id="contact" class="cols"><h2>Contact</h2><div>
+<p>Open to developer opportunities. Get in touch.</p>
+<div class="row"><span>gauravsinghparihar34@gmail.com</span><button type="button" data-copy="gauravsinghparihar34@gmail.com">Copy email</button></div>
+<div class="row"><span>+91 6263294784</span><button type="button" data-copy="6263294784">Copy number</button></div></div></section>
+</main>
+<footer class="w">Portfolio © Gaurav Singh Parihar</footer>
+<script>
+const $=s=>[...document.querySelectorAll(s)],root=document.documentElement;
+document.getElementById('theme').onclick=()=>{const d=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;root.dataset.theme=d?'light':'dark'};
+$('[data-copy]').forEach(b=>b.onclick=()=>{const l=b.textContent;navigator.clipboard.writeText(b.dataset.copy).then(()=>b.textContent='Copied',()=>getSelection().selectAllChildren(b.previousElementSibling));setTimeout(()=>b.textContent=l,1500)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-30% 0px -60%'});
+$('#about,section').forEach(s=>io.observe(s));
+</script>
+</body></html>
